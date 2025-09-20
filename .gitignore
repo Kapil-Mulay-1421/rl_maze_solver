@@ -1,0 +1,39 @@
+.venv/
+build/
+logs/
+# ROS 2 and colcon build artifacts
+install/
+log/
+colcon_ws.log
+*.log
+
+# Python cache and metadata
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor/IDE files
+.vscode/
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# CMake and build system files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ROS 2 package metadata
+*.egg-info/
+*.egg
+
+# models
+rl/trained_models
